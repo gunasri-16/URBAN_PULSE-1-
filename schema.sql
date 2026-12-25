@@ -1,0 +1,1 @@
+SHOW CREATE TABLE urban_pulse_db_3.service_requests;
